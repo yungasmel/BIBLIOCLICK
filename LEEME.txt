@@ -1,0 +1,26 @@
+BIBLIOCLICK — primera versión ampliada
+
+1. Descomprime BiblioClick.zip.
+2. Abre la carpeta BiblioClick en Visual Studio Code.
+3. Abre index.html.
+4. Si tienes Live Server instalado, pulsa "Go Live".
+5. Necesitas conexión a internet para las tipografías, la imagen de fondo, las portadas de Open Library y los libros de Project Gutenberg.
+
+FUNCIONES
+- Seis categorías con dos fichas de libros cada una.
+- Cinco lecturas destacadas.
+- Buscador por título, autor o categoría.
+- Portadas solicitadas a Open Library mediante ISBN. Si una edición no tiene portada disponible, aparece una cubierta de reserva.
+- Ventana de lectura dentro de la misma página.
+- Botón para regresar al catálogo.
+
+IMPORTANTE SOBRE LA LECTURA
+Esta versión integra ediciones HTML de Project Gutenberg en el lector interno para los títulos que tienen un identificador digital configurado. El texto se carga dentro de la ventana de BiblioClick. Algunos sitios pueden bloquear la visualización dentro de otras páginas (iframe); si ocurre, usa "Fuente original". Las fichas sin identificador todavía necesitan que se incorpore una edición digital. Los textos y derechos dependen de la edición y del país.
+
+ARCHIVOS
+- index.html: estructura.
+- style.css: apariencia visual.
+- script.js: catálogo, búsqueda y apertura del lector.
+- img/: carpeta para futuras portadas guardadas localmente.
+
+Este proyecto es una base para aprender. Conviene probar cada función y comprobar los enlaces antes de presentarlo como versión final.
